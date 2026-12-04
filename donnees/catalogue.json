@@ -1,6 +1,6 @@
 {
-  "version": 472,
-  "maj": "2026-12-04T13:51:40.016Z",
+  "version": 473,
+  "maj": "2026-12-04T13:52:21.847Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -2080,7 +2080,7 @@
       "vedette": false
     },
     "victorias-secret-gommage-corps-feel-comfort-vanilla-orchid-sandalwood": {
-      "prix": 10500,
+      "prix": 12000,
       "prixBarre": null,
       "stock": 1,
       "visuels": [
