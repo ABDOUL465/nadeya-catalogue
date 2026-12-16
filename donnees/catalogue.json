@@ -1,6 +1,6 @@
 {
-  "version": 488,
-  "maj": "2026-12-16T10:38:37.910Z",
+  "version": 489,
+  "maj": "2026-12-16T10:42:21.703Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -3410,6 +3410,25 @@
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-chill-1797417492001-1nekbh.avif",
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-chill-1797417493829-zjjsnr.avif",
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-chill-1797417495698-noce5i.avif"
+      ],
+      "masque": false,
+      "nouveaute": false,
+      "vedette": false
+    },
+    "lemme-gummies-curb": {
+      "prix": 27500,
+      "prixBarre": null,
+      "stock": null,
+      "visuels": [
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417566791-8sztkd.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417569006-zjk83x.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417570842-bp6scb.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417572935-74tpoh.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417575423-gpy7ut.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417577615-z18j86.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417680678-la31rt.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417682473-kicjph.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417684502-0irop7.jpg"
       ],
       "masque": false,
       "nouveaute": false,
