@@ -1,6 +1,6 @@
 {
-  "version": 484,
-  "maj": "2026-12-16T10:32:39.462Z",
+  "version": 485,
+  "maj": "2026-12-16T10:34:11.046Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -3351,6 +3351,19 @@
         "/media/produits/fenty-rouge-a-levres-liquide-bordeaux-1.jpg",
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-rouge-a-levres-liquide-bordeaux-1797417003588-8ado9d.png",
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-rouge-a-levres-liquide-bordeaux-1797417073482-btpunr.jpg"
+      ],
+      "masque": false,
+      "nouveaute": false,
+      "vedette": false
+    },
+    "fenty-rouge-a-levres-rouge": {
+      "prix": 25000,
+      "prixBarre": null,
+      "stock": null,
+      "visuels": [
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-rouge-a-levres-rouge-1797417227262-dt12fg.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-rouge-a-levres-rouge-1797417222832-t6nw7a.webp",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-rouge-a-levres-rouge-1797417224671-u56cna.webp"
       ],
       "masque": false,
       "nouveaute": false,
