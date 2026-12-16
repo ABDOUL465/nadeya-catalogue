@@ -1,6 +1,6 @@
 {
-  "version": 474,
-  "maj": "2026-12-04T13:52:51.273Z",
+  "version": 475,
+  "maj": "2026-12-16T10:15:47.336Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -3216,6 +3216,18 @@
         "/media/produits/eos-dirty-chai-dewy-lip-shine-2.jpg",
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/eos-dirty-chai-dewy-lip-shine-1795790914775-ap0tti.webp",
         "/media/produits/eos-dirty-chai-dewy-lip-shine-1.jpg"
+      ],
+      "masque": false,
+      "nouveaute": false,
+      "vedette": false
+    },
+    "fenty-skin-brume-corporelle-lil-miss-wonderful": {
+      "prix": 35000,
+      "prixBarre": null,
+      "stock": null,
+      "visuels": [
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-skin-brume-corporelle-lil-miss-wonderful-1797416134943-iylpvb.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-skin-brume-corporelle-lil-miss-wonderful-1797416138374-41d8ck.jpg"
       ],
       "masque": false,
       "nouveaute": false,
