@@ -1,6 +1,6 @@
 {
-  "version": 485,
-  "maj": "2026-12-16T10:34:11.046Z",
+  "version": 486,
+  "maj": "2026-12-16T10:36:05.396Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -3364,6 +3364,23 @@
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-rouge-a-levres-rouge-1797417227262-dt12fg.jpg",
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-rouge-a-levres-rouge-1797417222832-t6nw7a.webp",
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-rouge-a-levres-rouge-1797417224671-u56cna.webp"
+      ],
+      "masque": false,
+      "nouveaute": false,
+      "vedette": false
+    },
+    "fenty-stunna-lip-paint-rouge": {
+      "prix": 25000,
+      "prixBarre": null,
+      "stock": null,
+      "visuels": [
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-stunna-lip-paint-rouge-1797417324450-ymb74z.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-stunna-lip-paint-rouge-1797417327047-uyx5o1.jpg",
+        "/media/produits/fenty-stunna-lip-paint-rouge-2.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-stunna-lip-paint-rouge-1797417329015-3sujor.webp",
+        "/media/produits/fenty-stunna-lip-paint-rouge-1.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-stunna-lip-paint-rouge-1797417331813-ei8sli.webp",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-stunna-lip-paint-rouge-1797417333845-35afxr.webp"
       ],
       "masque": false,
       "nouveaute": false,
