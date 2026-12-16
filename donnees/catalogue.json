@@ -1,6 +1,6 @@
 {
-  "version": 489,
-  "maj": "2026-12-16T10:42:21.703Z",
+  "version": 490,
+  "maj": "2026-12-16T10:44:40.437Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -3429,6 +3429,24 @@
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417680678-la31rt.jpg",
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417682473-kicjph.jpg",
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-curb-1797417684502-0irop7.jpg"
+      ],
+      "masque": false,
+      "nouveaute": false,
+      "vedette": false
+    },
+    "lemme-gummies-burn": {
+      "prix": 27500,
+      "prixBarre": null,
+      "stock": null,
+      "visuels": [
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-burn-1797417803058-yelpuc.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-burn-1797417847390-r1kdfj.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-burn-1797417804838-0te3av.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-burn-1797417806568-7yy9ml.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-burn-1797417845373-u21x1s.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-burn-1797417808425-6z6pkk.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-burn-1797417810153-t1a46f.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-burn-1797417849352-4kx7q9.jpg"
       ],
       "masque": false,
       "nouveaute": false,
