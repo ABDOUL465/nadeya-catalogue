@@ -1,6 +1,6 @@
 {
-  "version": 476,
-  "maj": "2026-12-16T10:16:23.934Z",
+  "version": 477,
+  "maj": "2026-12-16T10:16:54.221Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -3240,6 +3240,18 @@
       "visuels": [
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-skin-brume-corporelle-vanilla-flowers-1797416172849-cxdenf.jpg",
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-skin-brume-corporelle-vanilla-flowers-1797416176204-38orf4.jpg"
+      ],
+      "masque": false,
+      "nouveaute": false,
+      "vedette": false
+    },
+    "fenty-skin-brume-corporelle-hey-bouquet": {
+      "prix": 35000,
+      "prixBarre": null,
+      "stock": null,
+      "visuels": [
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-skin-brume-corporelle-hey-bouquet-1797416203766-3kw7hj.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-skin-brume-corporelle-hey-bouquet-1797416206712-0v03q0.jpg"
       ],
       "masque": false,
       "nouveaute": false,
