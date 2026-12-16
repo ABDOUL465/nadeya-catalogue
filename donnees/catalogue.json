@@ -1,6 +1,6 @@
 {
-  "version": 479,
-  "maj": "2026-12-16T10:23:10.579Z",
+  "version": 480,
+  "maj": "2026-12-16T10:25:03.593Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -3282,6 +3282,22 @@
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/abaya-noire-perles-1797416428042-blhiod.jpg",
         "https://cdn.jsdelivr.net/gh/ABDOUL465/nadeya-catalogue@main/donnees/photos/abaya-noire-perles-1797416444333-v9ueio.mp4",
         "https://cdn.jsdelivr.net/gh/ABDOUL465/nadeya-catalogue@main/donnees/photos/abaya-noire-perles-1797416464386-wgqpvz.mp4"
+      ],
+      "masque": false,
+      "nouveaute": false,
+      "vedette": false
+    },
+    "abaya-noire-dentelle": {
+      "prix": 85000,
+      "prixBarre": null,
+      "stock": null,
+      "visuels": [
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/abaya-noire-dentelle-1797416627921-mbyo6w.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/abaya-noire-dentelle-1797416622866-7h0ui6.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/abaya-noire-dentelle-1797416625577-yw1t35.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/abaya-noire-dentelle-1797416631252-za5var.jpg",
+        "https://cdn.jsdelivr.net/gh/ABDOUL465/nadeya-catalogue@main/donnees/photos/abaya-noire-dentelle-1797416642846-78n50a.mp4",
+        "https://cdn.jsdelivr.net/gh/ABDOUL465/nadeya-catalogue@main/donnees/photos/abaya-noire-dentelle-1797416648031-5fqjui.mp4"
       ],
       "masque": false,
       "nouveaute": false,
