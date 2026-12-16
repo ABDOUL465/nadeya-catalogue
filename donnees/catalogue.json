@@ -1,6 +1,6 @@
 {
-  "version": 480,
-  "maj": "2026-12-16T10:25:03.593Z",
+  "version": 481,
+  "maj": "2026-12-16T10:26:17.663Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -3298,6 +3298,18 @@
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/abaya-noire-dentelle-1797416631252-za5var.jpg",
         "https://cdn.jsdelivr.net/gh/ABDOUL465/nadeya-catalogue@main/donnees/photos/abaya-noire-dentelle-1797416642846-78n50a.mp4",
         "https://cdn.jsdelivr.net/gh/ABDOUL465/nadeya-catalogue@main/donnees/photos/abaya-noire-dentelle-1797416648031-5fqjui.mp4"
+      ],
+      "masque": false,
+      "nouveaute": false,
+      "vedette": false
+    },
+    "abaya-ensemble-marbre-gris": {
+      "prix": 25000,
+      "prixBarre": null,
+      "stock": null,
+      "visuels": [
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/abaya-ensemble-marbre-gris-1797416739742-7sr152.jpg",
+        "https://cdn.jsdelivr.net/gh/ABDOUL465/nadeya-catalogue@main/donnees/photos/abaya-ensemble-marbre-gris-1797416753182-u8brhr.mp4"
       ],
       "masque": false,
       "nouveaute": false,
