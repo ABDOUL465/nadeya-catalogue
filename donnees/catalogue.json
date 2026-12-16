@@ -1,6 +1,6 @@
 {
-  "version": 487,
-  "maj": "2026-12-16T10:37:07.927Z",
+  "version": 488,
+  "maj": "2026-12-16T10:38:37.910Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -3394,6 +3394,22 @@
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-rouge-a-levres-blackr-berry-1797417417820-f4p0ul.jpg",
         "/media/produits/fenty-rouge-a-levres-blackr-berry-2.jpg",
         "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/fenty-rouge-a-levres-blackr-berry-1797417419795-2csi2v.jpg"
+      ],
+      "masque": false,
+      "nouveaute": false,
+      "vedette": false
+    },
+    "lemme-gummies-chill": {
+      "prix": 27500,
+      "prixBarre": null,
+      "stock": null,
+      "visuels": [
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-chill-1797417497465-2bns5b.jpg",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-chill-1797417490060-expw2x.avif",
+        "https://cdn.jsdelivr.net/gh/ABDOUL465/nadeya-catalogue@main/donnees/photos/lemme-gummies-chill-1797417487335-xcds6e.webm",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-chill-1797417492001-1nekbh.avif",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-chill-1797417493829-zjjsnr.avif",
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/lemme-gummies-chill-1797417495698-noce5i.avif"
       ],
       "masque": false,
       "nouveaute": false,
