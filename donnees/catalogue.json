@@ -1,6 +1,6 @@
 {
-  "version": 493,
-  "maj": "2026-12-16T11:56:18.467Z",
+  "version": 494,
+  "maj": "2026-12-16T11:56:40.122Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -3332,7 +3332,8 @@
       "prixBarre": null,
       "stock": null,
       "visuels": [
-        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/abaya-ensemble-marbre-marron-1797416822919-zgp4wp.jpg"
+        "https://raw.githubusercontent.com/ABDOUL465/nadeya-catalogue/main/donnees/photos/abaya-ensemble-marbre-marron-1797416822919-zgp4wp.jpg",
+        "https://cdn.jsdelivr.net/gh/ABDOUL465/nadeya-catalogue@main/donnees/photos/abaya-ensemble-marbre-marron-1797422195847-bqwo2f.mp4"
       ],
       "masque": false,
       "nouveaute": false,
