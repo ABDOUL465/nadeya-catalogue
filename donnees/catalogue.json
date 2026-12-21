@@ -1,6 +1,6 @@
 {
-  "version": 495,
-  "maj": "2026-12-20T14:28:11.803Z",
+  "version": 496,
+  "maj": "2026-12-21T23:47:04.848Z",
   "surcharges": {
     "velvet-petals": {
       "prix": 15000,
@@ -2892,7 +2892,7 @@
       "vedette": false
     },
     "lemme-gummies-grow": {
-      "prix": 25000,
+      "prix": 27500,
       "prixBarre": null,
       "stock": null,
       "visuels": [
@@ -2902,7 +2902,8 @@
       ],
       "masque": false,
       "nouveaute": false,
-      "vedette": false
+      "vedette": false,
+      "epuise": false
     },
     "fenty-beauty-pinceau-teint": {
       "prix": 30000,
